@@ -144,11 +144,11 @@
 
         <!-- Menú Desplegable Móvil -->
         <div id="mobile-menu" class="hidden md:hidden bg-white dark:bg-cardbg border-b border-slate-200 dark:border-slate-800 px-4 pt-2 pb-6 space-y-3 font-medium text-sm">
-            <a href="#sobre-mi" class="mobile-link block py-2 border-b border-slate-100 dark:border-slate-800 neon-nav-link">Sobre mí</a>
-            <a href="#proyectos" class="mobile-link block py-2 border-b border-slate-100 dark:border-slate-800 neon-nav-link">Proyectos</a>
-            <a href="#habilidades" class="mobile-link block py-2 border-b border-slate-100 dark:border-slate-800 neon-nav-link">Habilidades</a>
-            <a href="#experiencia" class="mobile-link block py-2 border-b border-slate-100 dark:border-slate-800 neon-nav-link">Experiencia</a>
-            <a href="#contacto" class="mobile-link block py-2 neon-nav-link">Contacto</a>
+            <a href="#sobre-mi" class="mobile-link block text-slate-600 dark:text-slate-300 py-2 border-b border-slate-100 dark:border-slate-800 neon-nav-link">Sobre mí</a>
+            <a href="#proyectos" class="mobile-link block text-slate-600 dark:text-slate-300 py-2 border-b border-slate-100 dark:border-slate-800 neon-nav-link">Proyectos</a>
+            <a href="#habilidades" class="mobile-link block text-slate-600 dark:text-slate-300 py-2 border-b border-slate-100 dark:border-slate-800 neon-nav-link">Habilidades</a>
+            <a href="#experiencia" class="mobile-link block text-slate-600 dark:text-slate-300 py-2 border-b border-slate-100 dark:border-slate-800 neon-nav-link">Experiencia</a>
+            <a href="#contacto" class="mobile-link block text-slate-600 dark:text-slate-300 py-2 neon-nav-link">Contacto</a>
         </div>
     </header>
 
@@ -200,7 +200,7 @@
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
                     <div class="md:col-span-1 flex justify-center">
                         <div class="relative w-40 h-40 sm:w-56 sm:h-56 rounded-2xl overflow-hidden border-2 border-primary/50 p-1 bg-gradient-to-tr from-primary to-secondary">
-                            <img src="assets/images/foto-perfil.jpg" alt="Jesús Bejarano González" class="w-full h-full object-cover rounded-xl bg-slate-800" onerror="this.src='https://via.placeholder.com/300?text=Jes%C3%BAs+Bejarano'">
+                            <img src="assets/images/foto-perfil.jpg" alt="Jesús Bejarano González" class="w-full h-full object-cover rounded-xl bg-slate-800" onerror="this.onerror=null;this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 300 300%22%3E%3Crect width=%22300%22 height=%22300%22 fill=%22%231e293b%22/%3E%3Ctext x=%2250%25%22 y=%2255%25%22 font-family=%22monospace%22 font-size=%2290%22 fill=%22%233b82f6%22 text-anchor=%22middle%22%3EJB%3C/text%3E%3C/svg%3E'">
                         </div>
                     </div>
                     <div class="md:col-span-2 space-y-4 text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
@@ -241,6 +241,7 @@
                     <div class="bg-white dark:bg-cardbg rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700/50 shadow-sm">
                         <div class="h-40 sm:h-48 bg-slate-800 relative overflow-hidden flex items-center justify-center text-slate-500 font-mono">
                             <i class="fa-solid fa-boxes-stacked text-4xl sm:text-5xl text-primary/40"></i>
+                            <img src="assets/images/gestion-almacen.png" alt="Captura del Sistema de Gestión de Almacén" loading="lazy" class="zoomable absolute inset-0 w-full h-full object-cover object-top cursor-zoom-in" onerror="this.remove()">
                         </div>
                         <div class="p-5 sm:p-6 space-y-3 sm:space-y-4">
                             <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Sistema de Gestión de Almacén (Carnicería)</h3>
@@ -274,11 +275,6 @@
                                 <span class="px-2 py-0.5 text-xs rounded-md bg-indigo-100 dark:bg-indigo-950 text-secondary font-mono">Node.js</span>
                                 <span class="px-2 py-0.5 text-xs rounded-md bg-indigo-100 dark:bg-indigo-950 text-secondary font-mono">Express</span>
                                 <span class="px-2 py-0.5 text-xs rounded-md bg-indigo-100 dark:bg-indigo-950 text-secondary font-mono">SQLite</span>
-                            </div>
-                            <div class="pt-3 flex items-center space-x-4 border-t border-slate-100 dark:border-slate-800">
-                                <a href="https://github.com/jesus-jbg" target="_blank" rel="noopener noreferrer" class="text-xs sm:text-sm font-medium text-slate-600 dark:text-slate-300 hover:text-primary flex items-center gap-2 neon-nav-link">
-                                    <i class="fa-brands fa-github text-base"></i> Código Fuente
-                                </a>
                             </div>
                         </div>
                     </div>
@@ -399,6 +395,14 @@
         <p>&copy; 2026 Jesús Bejarano González. Todos los derechos reservados.</p>
     </footer>
 
+    <!-- ==================== VISOR DE IMAGEN (LIGHTBOX) ==================== -->
+    <div id="lightbox" class="hidden fixed inset-0 z-[60] bg-black/85 backdrop-blur-sm items-center justify-center p-4 cursor-zoom-out" role="dialog" aria-modal="true" aria-label="Imagen ampliada">
+        <button id="lightbox-close" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-slate-800/80 text-white hover:text-primary text-xl" aria-label="Cerrar imagen">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+        <img id="lightbox-img" src="" alt="" class="max-w-full max-h-[90vh] rounded-lg shadow-2xl object-contain">
+    </div>
+
     <!-- Scripts de Interacción -->
     <script>
         // Modo Oscuro / Claro
@@ -477,6 +481,33 @@
         }, observerOptions);
 
         document.querySelectorAll('.fade-scroll').forEach((el) => observer.observe(el));
+
+        // Visor de imagen ampliada
+        const lightbox = document.getElementById('lightbox');
+        const lightboxImg = document.getElementById('lightbox-img');
+
+        function openLightbox(img) {
+            lightboxImg.src = img.src;
+            lightboxImg.alt = img.alt;
+            lightbox.classList.remove('hidden');
+            lightbox.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeLightbox() {
+            lightbox.classList.add('hidden');
+            lightbox.classList.remove('flex');
+            lightboxImg.src = '';
+            document.body.style.overflow = '';
+        }
+
+        document.querySelectorAll('img.zoomable').forEach(img => {
+            img.addEventListener('click', () => openLightbox(img));
+        });
+        lightbox.addEventListener('click', closeLightbox);
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && !lightbox.classList.contains('hidden')) closeLightbox();
+        });
     </script>
 </body>
 </html>
