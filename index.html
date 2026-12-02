@@ -190,7 +190,7 @@
                     Desarrollador <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">Full Stack Junior</span>
                 </h1>
                 <p class="text-base sm:text-xl text-slate-600 dark:text-slate-400 max-w-2xl mx-auto font-light leading-relaxed">
-                    Titulado en Desarrollo de Aplicaciones Web (DAW) capacitado para la construcción de soluciones software integrales utilizando <strong class="text-slate-800 dark:text-slate-200">Python (Odoo), PHP, Node.js y arquitectura de bases de datos SQL</strong>.
+                    Titulado en Desarrollo de Aplicaciones Web (DAW) capacitado para la construcción de soluciones software integrales utilizando <strong class="text-slate-800 dark:text-slate-200">Python (Odoo), PHP, Node.js, NestJS, Next.js y bases de datos SQL</strong>.
                 </p>
                 
                 <!-- Botones Principales con Efecto Neón -->
@@ -264,6 +264,42 @@
                 </h2>
                 <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
                     
+                    <!-- Proyecto 0: Bumpierro -->
+                    <div class="flip-card" tabindex="0" role="button" aria-pressed="false" aria-label="Bumpierro: pulsa para ver la app en acción">
+                        <div class="flip-inner">
+                    <div class="flip-face flip-front h-full flex flex-col bg-white dark:bg-cardbg rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700/50 shadow-sm">
+                        <div class="h-40 sm:h-48 bg-slate-800 relative overflow-hidden flex items-center justify-center text-slate-500 font-mono">
+                            <i class="fa-solid fa-dumbbell text-4xl sm:text-5xl text-primary/40"></i>
+                            <img src="assets/images/bumpierro.png" alt="Bumpierro: app de gestión para boxes de CrossFit" loading="lazy" class="absolute inset-0 w-full h-full object-cover object-top" onerror="this.remove()">
+                        </div>
+                        <div class="p-5 sm:p-6 space-y-3 sm:space-y-4">
+                            <h3 class="text-lg sm:text-xl font-bold text-slate-900 dark:text-white">Bumpierro: gestión de boxes de CrossFit</h3>
+                            <p class="text-slate-600 dark:text-slate-300 text-xs sm:text-sm leading-relaxed">
+                                Aplicación completa con roles (administrador/entrenador y socio), varios boxes por cuenta, reservas de clase, publicación del WOD y diario de marcas con progreso, constancia y ranking anónimo. La privacidad se aplica en el servidor y las marcas solo se registran si el socio hizo la clase. Cobros online en desarrollo.
+                            </p>
+                            <div class="flex flex-wrap gap-1.5 sm:gap-2 pt-1">
+                                <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">NestJS</span><span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">Next.js</span><span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">PostgreSQL</span><span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">Prisma</span><span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">TypeScript</span><span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">Docker</span>
+                            </div>
+                        </div>
+                    </div>
+                        <div class="flip-face flip-back relative h-full min-h-[22rem] bg-slate-800 rounded-xl overflow-hidden border border-slate-200 dark:border-slate-700/50 shadow-sm" aria-hidden="true" inert>
+                            <div class="absolute inset-0 flex items-center justify-center text-slate-500 font-mono text-xs text-center">
+                                <span class="px-4"><i class="fa-solid fa-film text-2xl block mb-2 text-primary/40"></i>Demo en vídeo próximamente</span>
+                            </div>
+                            <img src="assets/images/bumpierro.gif" alt="Demostración de Bumpierro" loading="lazy" class="absolute inset-0 w-full h-full object-contain bg-slate-900" onload="this.parentElement.querySelector('.expand-btn').classList.remove('hidden')" onerror="this.remove()">
+                            <button type="button" class="expand-btn hidden absolute top-3 right-3 z-10 w-9 h-9 rounded-lg bg-slate-900/80 hover:bg-primary text-white border border-slate-600 flex items-center justify-center transition-colors" aria-label="Ampliar la demostración" title="Ampliar">
+                                <i class="fa-solid fa-expand"></i>
+                            </button>
+                            <div class="absolute top-0 inset-x-0 p-4 sm:p-5 bg-gradient-to-b from-slate-900/90 via-slate-900/60 to-transparent">
+                                <h3 class="text-base sm:text-lg font-bold text-white drop-shadow pr-12">Bumpierro: gestión de boxes de CrossFit</h3>
+                            </div>
+                            <p class="absolute bottom-0 inset-x-0 px-4 sm:px-5 py-3 text-xs text-slate-200 flex items-center gap-2 bg-gradient-to-t from-slate-900/90 to-transparent">
+                                <i class="fa-solid fa-rotate-left"></i> Pulsa la tarjeta para volver
+                            </p>
+                        </div>
+                        </div>
+                    </div>
+
                     <!-- Proyecto 1 -->
                     <div class="flip-card" tabindex="0" role="button" aria-pressed="false" aria-label="Sistema de Gestión de Almacén: pulsa para ver la app en acción">
                         <div class="flip-inner">
@@ -413,6 +449,8 @@
                             <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">Odoo ERP</span>
                             <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">Node.js</span>
                             <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">Express</span>
+                                                    <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">NestJS</span>
+                            <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">TypeScript</span>
                         </div>
                     </div>
 
@@ -427,6 +465,9 @@
                             <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">XML</span>
                             <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">XHTML</span>
                             <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">Flutter</span>
+                                                    <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">React</span>
+                            <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">Next.js</span>
+                            <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">Tailwind CSS</span>
                         </div>
                     </div>
 
@@ -441,6 +482,8 @@
                             <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">PL/SQL</span>
                             <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">SQL</span>
                             <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">SQLite</span>
+                                                    <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">PostgreSQL</span>
+                            <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">Prisma</span>
                         </div>
                     </div>
 
@@ -456,6 +499,7 @@
                             <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">Notepad++</span>
                             <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">Sublime Text</span>
                             <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">XAMPP</span>
+                                                    <span class="px-2 py-0.5 text-xs rounded-md bg-blue-100 dark:bg-blue-950 text-primary font-mono">Docker</span>
                         </div>
                     </div>
 
